@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.example.api.integration.ProductIntegrationTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.75 s -- in com.example.api.integration.ProductIntegrationTest

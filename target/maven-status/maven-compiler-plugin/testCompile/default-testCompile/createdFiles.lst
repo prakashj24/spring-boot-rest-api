@@ -1,0 +1,3 @@
+com\example\api\integration\ProductIntegrationTest.class
+com\example\api\controller\AuthControllerTest.class
+com\example\api\service\ProductServiceTest.class
